@@ -1,0 +1,5 @@
+{
+  "name": "PPLX Agentic Task List Generator",
+  "description": "An application that transforms vague prompts into structured, agent-ready task lists using the Gemini API, inspired by the Perplexity agentic workflow.",
+  "requestFramePermissions": []
+}
